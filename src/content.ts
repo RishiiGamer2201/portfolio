@@ -63,6 +63,18 @@ export const publications: {
     links: [{ label: 'Challenge', href: 'https://macvi.org/workshop/macvi27/challenges/eurs' }],
   },
   {
+    authors: 'S. Rai, R. K. Singh, A. Aggarwal',
+    title: 'Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL',
+    venue: 'arXiv preprint, 2026',
+    status: 'Preprint',
+    note: 'Second author. Extends our Lexsi hackathon project. Poster under review at the Amazon Trusted AI Symposium 2027.',
+    links: [
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2611.34363' },
+      { label: 'Code', href: 'https://github.com/RishiiGamer2201/counterfactual-sql-rewards' },
+      { label: 'Models and data', href: 'https://huggingface.co/counterfactual-sql' },
+    ],
+  },
+  {
     authors: 'With VAIL',
     title: 'Open-vocabulary object detection',
     venue: 'CVPR 2027',
@@ -215,13 +227,13 @@ export const projects: {
 }[] = [
   {
     name: 'Counterfactual SQL Rewards',
-    line: 'Rewards an RL text-to-SQL agent only if its query is also right on hidden counterfactual copies of the database, so buggy queries that are right by luck stop getting paid. Paid reward hacks fell from 54.1% to 1.9% and paid buggy queries from 29.5% to 16.8%, with 0 of 2,847 correct queries rejected. Three-person team.',
-    tag: 'Lexsi Labs hackathon 2026',
+    line: 'Rewards an RL text-to-SQL agent only if its query is also right on hidden counterfactual copies of the database, so buggy queries that are right by luck stop getting paid. Paid reward hacks fell from 54.1% to 1.9% and paid buggy queries from 29.5% to 16.8%, with 0 of 2,847 correct queries rejected. Three-person team; written up as an arXiv preprint.',
+    tag: 'Lexsi hackathon 2026, top 10% of 369',
     tech: 'Python, PyTorch, LoRA, GRPO, SQLite, GCP L4',
     links: [
-      { label: 'Article', href: 'https://huggingface.co/spaces/sqlcf-lexsi/counterfactual-sql-article' },
-      { label: 'Demo', href: 'https://huggingface.co/spaces/sqlcf-lexsi/counterfactual-sql-demo' },
-      { label: 'GitHub', href: 'https://github.com/RishiiGamer2201/sexsi_hack' },
+      { label: 'Paper', href: 'https://arxiv.org/abs/2611.34363' },
+      { label: 'Demo', href: 'https://huggingface.co/spaces/counterfactual-sql/counterfactual-sql-demo' },
+      { label: 'GitHub', href: 'https://github.com/RishiiGamer2201/counterfactual-sql-rewards' },
     ],
   },
   {
