@@ -9,7 +9,7 @@ A recruiter-focused portfolio for Rishii Kumar Singh, an AI/ML engineer and unde
 ## What the site highlights
 
 - Measured AI/ML work at WESEE, Indian Navy
-- Undergraduate research at AIMS-DTU and VAIL, plus a remote collaboration with Dr. Arpan Kusari, with status-labeled research cards
+- Undergraduate research at AIMS-DTU, VAIL and UMTRI, with status-labeled research cards
 - Top 3.5% in GirlScript Summer of Code 2026
 - Multi-agent orchestration, offline multilingual retrieval, grounded RAG, and multimodal computer vision projects
 - A downloadable one-page resume and direct contact paths
