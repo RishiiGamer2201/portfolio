@@ -11,7 +11,7 @@ export const profile = {
   email: 'rishiikumarsingh2201@gmail.com',
   avatar: 'https://github.com/RishiiGamer2201.png?size=240',
   summary:
-    'I build and evaluate AI systems, and I care most about whether the evaluation can be trusted. Environmental Engineering undergraduate at Delhi Technological University, working on computer vision, multilingual NLP and LLM applications, with research at AIMS-DTU, VAIL and UMTRI, University of Michigan.',
+    'I build and evaluate AI systems, and I care most about whether the evaluation can be trusted. Environmental Engineering undergraduate at Delhi Technological University, working on computer vision, multilingual NLP and LLM applications, with research at AIMS-DTU and VAIL, and a remote collaboration with Dr. Arpan Kusari.',
   status: 'Open to research and AI/ML engineering internships for summer 2027.',
 }
 
@@ -168,12 +168,13 @@ export const experience: {
     ],
   },
   {
-    role: 'Remote Research Collaborator',
-    org: 'UMTRI, University of Michigan',
+    role: 'Research Collaborator',
+    org: 'with Dr. Arpan Kusari (remote)',
     period: 'Sep 2026 to present',
     points: [
-      'Leading the next version of the MatPredict benchmark for material segmentation and inverse rendering with Dr. Arpan Kusari.',
-      'Reproduced the published results and built self-tested evaluation tooling with bootstrap confidence intervals.',
+      'Research on material segmentation and the gap between synthetic training data and real-world images, extending the MatPredict synthetic materials dataset.',
+      'Built real-world evaluation pipelines and benchmarked CNN, transformer and vision foundation model baselines (DINOv2, DINOv3) for material segmentation.',
+      'Developed synthetic data tooling with Blender and BlenderProc, and statistical evaluation with bootstrap confidence intervals.',
     ],
   },
   {
